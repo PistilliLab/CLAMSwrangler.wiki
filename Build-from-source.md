@@ -1,0 +1,57 @@
+If you wish to build CLAMS Wrangler yourself you can do so using *pyinstaller*. The build directions are slightly different for each OS and to target a specific OS you have to build on that OS (i.e. Windows executable has to be built on Windows).
+
+# VENV setup
+It is highly recommended to create a virtual environment to both prevent dependency conflicts and reduce the executable size by only packaging what is needed.
+
+Start by cloning the repository to a location of your choice.
+
+~~~
+git clone https://github.com/PistilliLab/CLAMSwrangler.git
+~~~
+
+Create a venv.
+
+~~~
+python -m venv /path/to/new/virtual/environment
+~~~
+
+Now install the required dependencies in this virtual environment.
+
+# Linux
+Make sure that *pyinstaller* is installed in your venv.
+
+Create a .spec file for the build. **Note:** the separator for adding data on Linux is ```:```.
+~~~
+pyi-makespec --onefile --noconsole --add-data "logo.png:." --add-data "icon.ico:." --add-data "icon.png:." --add-data "instructions.txt:." main.py
+~~~
+
+Run *pyinstaller* using the .spec file.
+~~~
+pyinstaller main.spec
+~~~
+
+# Windows
+Make sure that *pyinstaller* is installed in your venv.
+
+Create a .spec file for the build. **Note:** the separator for adding data on Linux is ```;```.
+~~~
+pyi-makespec.exe --onefile --noconsole --add-data "logo.png;." --add-data "icon.png;." --add-data "icon.ico;." --add-data "instructions.txt;." main.py
+~~~
+
+Run *pyinstaller* using the .spec file.
+~~~
+pyinstaller.exe .\main.spec
+~~~
+
+# Mac
+Make sure that *pyinstaller* is installed in your venv.
+
+Create a .spec file for the build. **Note:** the separator for adding data on Linux is ```TODO: add here```.
+~~~
+TODO: add command.
+~~~
+
+Run *pyinstaller* using the .spec file.
+~~~
+TODO: add command.
+~~~
