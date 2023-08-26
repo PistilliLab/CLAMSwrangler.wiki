@@ -1,8 +1,4 @@
-Welcome to the CLAMS Wrangler wiki!
-
-CLAMS Wrangler is designed to have a simple interface that is easy to use and lets you quickly process your raw data in seconds.
-
-## Usage
+# Options
 
 ```Directory Path``` - Click "Browse" and select the directory containing all of the exported .csv files you want to process. They must all be placed into one directory. You must export the data for each channel as a .csv, CLAMS Wrangler can not process the raw data formats (.ADTA, .BDTA, .CDTA, .MDTA, .PDTA). 
 
@@ -18,6 +14,6 @@ Trim hours has an additional option that allows you to define what light cycle t
 
 Alternatively, you can manually enter the ID and group label using the input boxes in the CLAMS Wrangler GUI.
 
----
+# Run Program
 
 After all setting are configured, simply click ```Start Processing``` to run the program. If there are errors they will output to the text box above the button.
