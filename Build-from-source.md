@@ -33,7 +33,7 @@ pyinstaller main.spec
 # Windows
 Make sure that *pyinstaller* is installed in your venv.
 
-Create a .spec file for the build. **Note:** the separator for adding data on Linux is ```;```.
+Create a .spec file for the build. **Note:** the separator for adding data on Windows is ```;```.
 ~~~
 pyi-makespec.exe --onefile --noconsole --add-data "logo.png;." --add-data "icon.png;." --add-data "icon.ico;." --add-data "instructions.txt;." main.py
 ~~~
