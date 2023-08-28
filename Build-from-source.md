@@ -46,7 +46,7 @@ pyinstaller.exe .\main.spec
 # Mac
 Make sure that *pyinstaller* is installed in your venv.
 
-Create a .spec file for the build. **Note:** the separator for adding data on Linux is ```TODO: add here```.
+Create a .spec file for the build. **Note:** the separator for adding data on Mac is ```:```.
 ~~~
 pyi-makespec --onefile --noconsole --name CLAMS_Wrangler_v1.0.0_macOS --icon CLAMS_icon.png --add-data "logo.png:." --add-data "CLAMS_icon.png:." --add-data "instructions.txt:." main.py
 ~~~
