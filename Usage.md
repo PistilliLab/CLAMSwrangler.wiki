@@ -2,7 +2,7 @@
 
 ```Directory Path``` - Click "Browse" and select the directory containing all of the exported .csv files you want to process. They must all be placed into one directory. You must export the data for each channel as a .csv, CLAMS Wrangler can not process the raw data formats (.ADTA, .BDTA, .CDTA, .MDTA, .PDTA). 
 
-```Trim Hours``` - This is the number of hours you want to trim from the beginning of your data. For most CLAMS studies, it is recommended to trim at least 24 hours from the start of data collection to allow the animals to adjust to the new environment and for the sampling readouts to stabilize.
+```Trim Hours``` - This is the number of hours you want to trim from the beginning of your data. For most CLAMS studies, somewhere in the range of 1 to 6 hours should be sufficient to allow the animals to acclimate to the system. If you have a very short CLAMS run, then you may want to skip trimming any.
 
 Trim hours has an additional option that allows you to define what light cycle to start in following the trim, which is either the light (LED LIGHTNESS = 100) or dark (LED LIGHTNESS = 100) cycle. Select "Start Light" or "Start Dark", respectively. If you do not select an option, it will just start and whatever the next light cycle is.
 
