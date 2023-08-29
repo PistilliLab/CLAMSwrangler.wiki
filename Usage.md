@@ -4,7 +4,7 @@
 
 ```Trim Hours``` - This is the number of hours you want to trim from the beginning of your data. For most CLAMS studies, somewhere in the range of 1 to 6 hours should be sufficient to allow the animals to acclimate to the system. If you have a very short CLAMS run, then you may want to skip trimming any.
 
-Trim hours has an additional option that allows you to define what light cycle to start in following the trim, which is either the light (LED LIGHTNESS = 100) or dark (LED LIGHTNESS = 100) cycle. Select "Start Light" or "Start Dark", respectively. If you do not select an option, it will just start and whatever the next light cycle is.
+Trim hours has an additional option that allows you to define what light cycle to start in following the trim, which is either the light (LED LIGHTNESS = 100) or dark (LED LIGHTNESS = 100) cycle. Select "Start Light" or "Start Dark", respectively. If you do not select an option, it will just start at whatever the next light cycle is.
 
 ```Keep Hours``` - This is the number of hours you want to retain following the trimming. For most CLAMS studies, at least 72 hours is a good starting point.
 
