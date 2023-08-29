@@ -22,12 +22,12 @@ Make sure that *pyinstaller* is installed in your venv.
 
 Create a .spec file for the build. **Note:** the separator for adding data on Linux is ```:```.
 ~~~
-pyi-makespec --onefile --noconsole --add-data "logo.png:." --add-data "icon.ico:." --add-data "icon.png:." --add-data "instructions.txt:." main.py
+pyi-makespec --onefile --noconsole --name CLAMS_Wrangler_v1.0.0_Linux --icon CLAMS_icon.png --add-data "logo.png:." --add-data "CLAMS_icon.ico:." --add-data "CLAMS_icon.png:." --add-data "instructions.txt:." main.py
 ~~~
 
 Run *pyinstaller* using the .spec file.
 ~~~
-pyinstaller main.spec
+pyinstaller CLAMS_Wrangler_v1.0.0_Linux.spec
 ~~~
 
 # Windows
@@ -35,12 +35,12 @@ Make sure that *pyinstaller* is installed in your venv.
 
 Create a .spec file for the build. **Note:** the separator for adding data on Windows is ```;```.
 ~~~
-pyi-makespec.exe --onefile --noconsole --add-data "logo.png;." --add-data "icon.png;." --add-data "icon.ico;." --add-data "instructions.txt;." main.py
+pyi-makespec.exe --onefile --noconsole --name CLAMS_Wrangler_v1.0.0_Windows --icon CLAMS_icon.png --add-data "logo.png;." --add-data "CLAMS_icon.png;." --add-data "CLAMS_icon.ico;." --add-data "instructions.txt;." main.py
 ~~~
 
 Run *pyinstaller* using the .spec file.
 ~~~
-pyinstaller.exe .\main.spec
+pyinstaller.exe .\CLAMS_Wrangler_v1.0.0_Windows.spec
 ~~~
 
 # Mac
