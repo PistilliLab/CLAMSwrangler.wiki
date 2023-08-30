@@ -88,3 +88,6 @@ The ```Combined_CLAMS_data``` folder contains the combined data from all of your
 But the main output is located in the ```./Combined_CLAMS_data/Reformatted_CSVs``` directory. This is where all of the variables of interest (e.g. RER, VO2, VCO2) are reformatted using the experimental configuration file.
 
 The format of these .csvs are intended to be input directly into statistics programs for rapid analysis. At the moment, this formatted data structure has only been tested on [JASP](https://jasp-stats.org/), which is a free and open-source statistics tool that resembles SPSS. Direct support of output formats relevant to other statistics programs may be added in the future.
+
+# Details on Data Processing
+TODO: provide technical details on how various settings affect the data processing.
